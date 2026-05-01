@@ -27,59 +27,93 @@ class HomeScreen extends StatelessWidget {
         ],
       ),
       body: Center(
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          crossAxisAlignment: CrossAxisAlignment.end,
-          children: [
-            InkWell(
-              onDoubleTap: () {
-                debugPrint("nigga ");
-              },
-              onTap: () {
-                debugPrint("ashar great ");
-              },
-              onLongPress: () {
-                debugPrint("zaid");
-              },
-              child: Container(
-                height: 100,
-                width: 150,
+        child: SingleChildScrollView(
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            crossAxisAlignment: CrossAxisAlignment.end,
+            children: [
+              InkWell(
+                onDoubleTap: () {
+                  debugPrint("nigga ");
+                },
+                onTap: () {
+                  debugPrint("ashar great ");
+                },
+                onLongPress: () {
+                  debugPrint("zaid");
+                },
+                child: Container(
+                  height: 100,
+                  width: 150,
 
-                decoration: BoxDecoration(
-                  color: Colors.amber,
-                  // borderRadius: BorderRadius.circular(15),
-                  shape: BoxShape.circle,
-                  boxShadow: [
-                    BoxShadow(
-                      color: Colors.black, // Shadow color (required)
-                      offset: Offset(1, 2), // Shadow direction (required)
-                      blurRadius: 10, // Softness of shadow
-                      spreadRadius: 2,
-                    ),
-                  ],
+                  decoration: BoxDecoration(
+                    color: Colors.amber,
+                    // borderRadius: BorderRadius.circular(15),
+                    shape: BoxShape.circle,
+                    boxShadow: [
+                      BoxShadow(
+                        color: Colors.black, // Shadow color (required)
+                        offset: Offset(1, 2), // Shadow direction (required)
+                        blurRadius: 10, // Softness of shadow
+                        spreadRadius: 2,
+                      ),
+                    ],
+                  ),
                 ),
               ),
-            ),
 
-            SizedBox(height: 30),
-            ElevatedButton(
-              onPressed: () {},
-              child: Container(
-                height: 50,
-                width: 100,
-                decoration: BoxDecoration(color: Colors.lightBlue),
+              SizedBox(height: 30),
+              ElevatedButton(
+                onPressed: () {},
+                child: Container(
+                  height: 50,
+                  width: 100,
+                  decoration: BoxDecoration(color: Colors.lightBlue),
+                ),
               ),
-            ),
-            TextButton(onPressed: () {}, child: Text("see more..")),
-            SizedBox(height: 10),
-            Padding(
-              padding: const EdgeInsets.all(20.0),
-              child: CustomWidget(
-                imageUrl:
-                    "https://plus.unsplash.com/premium_photo-1776100223695-56aada728d1f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwyMHx8fGVufDB8fHx8fA%3D%3D",
+              TextButton(onPressed: () {}, child: Text("see more..")),
+              SizedBox(height: 10),
+              Padding(
+                padding: const EdgeInsets.all(20.0),
+                child: CustomWidget(
+                  imageUrl:
+                      "https://plus.unsplash.com/premium_photo-1776100223695-56aada728d1f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwyMHx8fGVufDB8fHx8fA%3D%3D",
+                ),
               ),
-            ),
-          ],
+              SizedBox(height: 10),
+              Padding(
+                padding: const EdgeInsets.all(20.0),
+                child: CustomWidget(
+                  imageUrl:
+                      "https://plus.unsplash.com/premium_photo-1776100223695-56aada728d1f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwyMHx8fGVufDB8fHx8fA%3D%3D",
+                ),
+              ),
+              SizedBox(height: 10),
+              Padding(
+                padding: const EdgeInsets.all(20.0),
+                child: CustomWidget(
+                  imageUrl:
+                      "https://plus.unsplash.com/premium_photo-1776100223695-56aada728d1f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwyMHx8fGVufDB8fHx8fA%3D%3D",
+                ),
+              ),
+              SizedBox(height: 10),
+              Padding(
+                padding: const EdgeInsets.all(20.0),
+                child: CustomWidget(
+                  imageUrl:
+                      "https://plus.unsplash.com/premium_photo-1776100223695-56aada728d1f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwyMHx8fGVufDB8fHx8fA%3D%3D",
+                ),
+              ),
+              SizedBox(height: 10),
+              Padding(
+                padding: const EdgeInsets.all(20.0),
+                child: CustomWidget(
+                  imageUrl:
+                      "https://plus.unsplash.com/premium_photo-1776100223695-56aada728d1f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwyMHx8fGVufDB8fHx8fA%3D%3D",
+                ),
+              ),
+            ],
+          ),
         ),
       ),
     );

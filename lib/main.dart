@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:home_practice/screens/home_screen.dart';
+import 'package:home_practice/screens/listview_builder.dart';
 
 void main() {
   runApp(const MyApp());
@@ -12,6 +13,6 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: HomeScreen());
+      home: ListviewBuilderScreen());
   }
 }
