@@ -1,8 +1,4 @@
-// normal List view Builder 
-
-
-
-
+// normal List view Builder
 
 // import 'package:flutter/material.dart';
 
@@ -53,14 +49,10 @@
 //   }
 // }
 
-
-
-
 // multiple scrolling in one screen
 
-
-
 import 'package:flutter/material.dart';
+import 'package:home_practice/screens/third_screen.dart';
 
 class ListviewBuilderScreen extends StatelessWidget {
   const ListviewBuilderScreen({super.key});
@@ -68,7 +60,19 @@ class ListviewBuilderScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text("List View Builder", style: TextStyle())),
+      appBar: AppBar(
+        automaticallyImplyLeading: false,
+        leading: InkWell(
+          onTap: () {
+            Navigator.push(
+              context,
+              MaterialPageRoute(builder: (context) => ThirdScreen()),
+            );
+          },
+          child: Icon(Icons.add),
+        ),
+        title: Text("List View Builder", style: TextStyle()),
+      ),
       body: Column(
         children: [
           SingleChildScrollView(

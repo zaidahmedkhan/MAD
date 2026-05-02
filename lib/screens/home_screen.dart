@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:home_practice/screens/listview_builder.dart';
 import 'package:home_practice/widgets/custom_widget.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -13,10 +14,17 @@ class HomeScreen extends StatelessWidget {
         title: Text("first class", style: TextStyle(color: Colors.blueGrey)),
         leading: Icon(Icons.person_2),
         actions: [
-          Icon(Icons.person_2),
+          GestureDetector(
+            onTap: (){
+              Navigator.push(context, MaterialPageRoute(builder: (context){
+                return ListviewBuilderScreen();
+              }));
+            },
+            child: Icon(Icons.person_2)),
           GestureDetector(
             onTap: () {
               debugPrint("button tapped");
+
             },
             onDoubleTap: () {
               debugPrint("nigga ");
